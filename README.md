@@ -183,7 +183,7 @@ Practical AI training
 ### 🧠 AI, LLM & Agent Engineering
 
 <p>
-  <img src="https://cdn.simpleicons.org/openai/412991" height="40" alt="OpenAI" /> &nbsp;&nbsp;
+ <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/openai.svg" height="40" alt="OpenAI" /> &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/anthropic/D97757" height="40" alt="Anthropic" /> &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="40" alt="Gemini" /> &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="40" alt="LangChain" /> &nbsp;&nbsp;
@@ -230,7 +230,7 @@ Practical AI training
 ### ☁️ Infrastructure & Developer Tools
 
 <p>
-  <img src="https://cdn.simpleicons.org/amazonaws/232F3E" height="40" alt="AWS" /> &nbsp;&nbsp;
+ <img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/amazonaws.svg" height="40" alt="AWS" /> &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/digitalocean/0080FF" height="40" alt="DigitalOcean" /> &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/hostinger/673DE6" height="40" alt="Hostinger" /> &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="Docker" /> &nbsp;&nbsp;
