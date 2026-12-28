@@ -167,33 +167,79 @@ Practical AI training
 
 ## 🧠 My Tech Stack
 
-<div align="center">
+ <div align="center">
 
-**Automation & Orchestration**
+### ⚙️ Automation & Orchestration
 
-<img src="https://skillicons.dev/icons?i=docker,linux" />
+<p>
+  <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="40" alt="n8n" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/zapier/FF4A00" height="40" alt="Zapier" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/make/6D00CC" height="40" alt="Make" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="Docker" />
+</p>
 
-`n8n` · `Zapier` · `Make.com` · `Webhooks` · `API Integrations`
+`n8n` · `Make.com` · `Zapier` · `Webhooks` · `API Integrations`
 
-**AI, LLM & Agent Engineering**
+### 🧠 AI, LLM & Agent Engineering
 
-<img src="https://skillicons.dev/icons?i=python" />
+<p>
+  <img src="https://cdn.simpleicons.org/openai/412991" height="40" alt="OpenAI" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic/D97757" height="40" alt="Anthropic" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="40" alt="Gemini" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="40" alt="LangChain" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/ollama/000000" height="40" alt="Ollama" />
+</p>
 
-`OpenAI` · `GPT-4` · `Gemini` · `LangChain` · `RAG` · `Ollama`
+`OpenAI` · `GPT-4` · `Claude` · `Gemini` · `LangChain` · `LangGraph` · `RAG` · `MCP` · `Ollama`
 
-**Backend, APIs & Databases**
+### 🎙️ Voice AI & Conversational Agents
 
-<img src="https://skillicons.dev/icons?i=nodejs,postgres,mongodb,supabase,redis,fastapi" />
+<p>
+  <img src="https://cdn.simpleicons.org/elevenlabs/000000" height="40" alt="ElevenLabs" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/openai/412991" height="40" alt="OpenAI" />
+</p>
 
-`Python` · `FastAPI` · `REST APIs` · `Celery`
+`ElevenLabs` · `Retell AI` · `OpenAI Realtime API` · `WebSockets` · `Voice Agents`
 
-**Frontend & Development**
+### 🐍 Backend, APIs & Databases
 
-<img src="https://skillicons.dev/icons?i=react,typescript,javascript,nextjs,tailwind" />
+<p>
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="40" alt="Python" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/fastapi/009688" height="40" alt="FastAPI" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" height="40" alt="Node.js" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="40" alt="PostgreSQL" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mongodb/47A248" height="40" alt="MongoDB" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/redis/DC382D" height="40" alt="Redis" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/supabase/3FCF8E" height="40" alt="Supabase" />
+</p>
 
-**Infrastructure & Tools**
+`Python` · `FastAPI` · `Node.js` · `REST APIs` · `PostgreSQL` · `MongoDB` · `Redis` · `Supabase` · `Celery`
 
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
+### 💻 Frontend & Development
+
+<p>
+  <img src="https://cdn.simpleicons.org/react/61DAFB" height="40" alt="React" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/3178C6" height="40" alt="TypeScript" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" height="40" alt="JavaScript" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nextdotjs/000000" height="40" alt="Next.js" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="Tailwind CSS" />
+</p>
+
+`React` · `TypeScript` · `JavaScript` · `Next.js` · `Tailwind CSS` · `HTML` · `CSS`
+
+### ☁️ Infrastructure & Developer Tools
+
+<p>
+  <img src="https://cdn.simpleicons.org/amazonaws/232F3E" height="40" alt="AWS" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/digitalocean/0080FF" height="40" alt="DigitalOcean" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/hostinger/673DE6" height="40" alt="Hostinger" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/2496ED" height="40" alt="Docker" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/FCC624" height="40" alt="Linux" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="Git" /> &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/181717" height="40" alt="GitHub" />
+</p>
+
+`AWS` · `DigitalOcean` · `Hostinger` · `Docker` · `Linux` · `Git` · `GitHub`
 
 </div>
 
