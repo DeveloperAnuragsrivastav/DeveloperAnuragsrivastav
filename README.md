@@ -201,15 +201,15 @@ Practical AI training
 
 ## 📈 GitHub Analytics
 
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DeveloperAnuragsrivastav&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=DeveloperAnuragsrivastav&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
 
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=DeveloperAnuragsrivastav&theme=tokyonight&hide_border=true" />
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeveloperAnuragsrivastav&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=DeveloperAnuragsrivastav&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
